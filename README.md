@@ -238,10 +238,10 @@ All four group members collaboratively participated in model training and evalua
 
 Each member also had a primary technical responsibility across the four exercises:
 
-- **Sandul:** Exercise 1 – MLP implementation and experimentation.
-- **Hasini:** Exercise 2 – CNN implementation and experimentation.
-- **Kavindi:** Exercise 3 – Regularisation experiments.
-- **Ridmi:** Exercise 4 – Width and depth comparison experiments.
+- **Sandul Akash:** Exercise 1 – MLP implementation and experimentation.
+- **Karuna Chathurangi:** Exercise 2 – CNN implementation and experimentation.
+- **Dewage Kavindi:** Exercise 3 – Regularisation experiments.
+- **Gothatuwa Ranasinghe:** Exercise 4 – Width and depth comparison experiments.
 
 ## Academic Purpose
 
