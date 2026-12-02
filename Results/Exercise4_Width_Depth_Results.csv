@@ -1,0 +1,7 @@
+Experiment,Model,Parameters,Training Loss,Training Accuracy (%),Final Validation Accuracy (%),Best Validation Accuracy (%),Best Epoch
+Width,Narrow CNN,25578,0.7022,75.77,67.1,68.44,6
+Width,Baseline Width CNN,60362,0.4786,83.49,70.3,71.72,9
+Width,Wide CNN,157578,0.3942,86.13,72.14,72.14,10
+Depth,Shallow CNN,21386,0.8853,69.42,65.04,65.7,7
+Depth,Baseline Depth CNN,60362,0.4812,83.37,70.04,70.46,9
+Depth,Deep CNN,175178,0.1652,94.23,72.92,74.28,7
